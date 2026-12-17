@@ -1,0 +1,19 @@
+[project]
+name = "analizar-video"
+version = "1.0.0"
+description = "Gets the transcript and frames of a video so Claude can read it"
+requires-python = ">=3.13,<3.14"
+dependencies = [
+    # av 19.x breaks the audio decoding of faster-whisper 1.2.1.
+    "av==15.1.0",
+    "ctranslate2==4.8.4",
+    # JS runtime that yt-dlp needs for YouTube.
+    "deno==2.9.8",
+    "faster-whisper==1.2.1",
+    # Ships its own ffmpeg, so none has to be installed on the system.
+    "imageio-ffmpeg==0.7.0",
+    "yt-dlp[default]==2026.10.26",
+]
+
+[tool.uv]
+package = false

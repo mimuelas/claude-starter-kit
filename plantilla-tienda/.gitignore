@@ -1,0 +1,12 @@
+# Heavy or private material stays on the computer, not in git.
+contenido/**/*.mp4
+contenido/**/*.mov
+contenido/crudo/*
+!contenido/crudo/.gitkeep
+contenido/referencia/*
+!contenido/referencia/.gitkeep
+analisis/
+.tmp/
+node_modules/
+.env*
+*.log
