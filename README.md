@@ -14,8 +14,9 @@ Herramientas y forma de trabajar para que Claude haga cosas por ti: usar tu nave
 | Skill `telegram` | Claude te manda mensajes y archivos al móvil |
 | Skill `rutinas` | Claude trabaja solo a una hora fija y te deja un informe |
 | Skill `automatizar` | Decide si algo que repites debe ser una nota, una skill, un script o una rutina, y lo crea |
+| Skill `pipeline` | Reparte una tarea grande en varios agentes con un plan que apruebas. **Consume muchos tokens**: solo para lo que lo merezca |
 | `plantilla-tienda/` | Repo de partida para las redes de una tienda: marca, calendario, material y plan semanal |
-| `docs/` | [Filosofía](docs/filosofia.md), [publicar en redes](docs/redes.md), [hacer vídeos](docs/videos.md) y [reglas para tu CLAUDE.md](docs/reglas-para-claude.md) |
+| `docs/` | [Filosofía](docs/filosofia.md), [herramientas que existen](docs/herramientas.md), [fronts bonitos](docs/fronts.md), [publicar en redes](docs/redes.md), [hacer vídeos](docs/videos.md) y [reglas para tu CLAUDE.md](docs/reglas-para-claude.md) |
 
 Una **skill** es una carpeta con instrucciones que Claude lee solo cuando hacen falta. No hay que llamarlas por su nombre: pides algo y la usa.
 
@@ -37,5 +38,5 @@ Probado en Windows 11. En Mac y Linux debería funcionar, pero no está probado.
 ## Antes de usarlo
 
 - **Lee lo que instalas.** Una skill son instrucciones que Claude va a seguir, vengan de quien vengan. Son archivos cortos; si no entiendes algo, pídele a Claude que te lo explique.
-- **El navegador tiene tus sesiones abiertas**: trata esa carpeta de perfil como una contraseña.
+- **El navegador tiene tus sesiones abiertas**: trata esa carpeta de perfil como una contraseña. Mientras esté abierto, cualquier programa de tu PC puede manejarlo; ciérralo con `node <ruta de la skill>/scripts/close.js` cuando no lo uses.
 - **Tus contraseñas, tokens y datos de clientes no van a git**, tampoco en un repo privado.
